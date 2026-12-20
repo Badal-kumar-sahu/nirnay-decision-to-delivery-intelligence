@@ -1,0 +1,48 @@
+import {createServer} from 'vite';
+import {createRequire} from 'node:module';
+import {resolve} from 'node:path';
+import assert from 'node:assert/strict';
+const {chromium}=createRequire(import.meta.url)('playwright');
+const browser=await chromium.launch({executablePath:process.env.CHROME_PATH});
+const server=await createServer({root:'ui',server:{host:'127.0.0.1',port:41931,strictPort:true},
+ resolve:{alias:{'@forge/bridge':resolve('../docs/film/replay.mjs')}}});
+try{
+ await server.listen();
+ const page=await browser.newPage({viewport:{width:1250,height:760},deviceScaleFactor:1.5});const snap=async n=>{await page.evaluate(()=>scrollTo(0,0));await page.screenshot({fullPage:true,path:'../docs/film/'+n+'.png'})};
+ const errors=[];
+ page.on('pageerror',e=>errors.push(e.message));
+ page.setDefaultTimeout(8000);
+ await page.goto('http://127.0.0.1:41931/');
+ const click=name=>page.getByRole('button',{name,exact:true}).click();
+ const see=text=>page.getByText(text,{exact:false}).first().waitFor();
+ await see('Forge connected');
+ await see('Welcome to NIRNAY');
+ await see('Read-only');await snap('welcome');
+ await click('Check access and safety');
+ await see('Access check finished');
+ assert.equal(await page.getByText('Enable restricted review for this pair').count(),0);
+ await click('Overview');
+ await click('Scan workspace');
+ await click('Decision Explorer');
+ await click('Inspect evidence');
+ await see('Review is restricted');
+ assert.equal(await page.getByRole('button',{name:'Approve proposal'}).count(),0);
+ await page.goto('http://127.0.0.1:41931/?reviewer');
+ await see('Restricted reviewer');
+ await click('Scan workspace');
+ await see('Scan complete');await snap('overview');
+ await click('Decision Explorer');
+ await page.getByLabel('Search evidence').fill('NIR-1');
+ await snap('explorer');await click('Execution Intelligence');
+ await page.getByLabel('Filter').selectOption('Database review');
+ await click('Inspect evidence');
+ await see('Proposed description');
+ await page.getByLabel('Review reason').fill('Scope limited to NIR-1 (summary)');
+ await snap('review');await click('Approve proposal');
+ await click('Apply approved description to NIR-1');
+ await see('Verified description');
+ await click('Verification');
+ await see('Expected hash');await snap('verify');
+ await click('Audit Trail');
+ await see('Scope limited to NIR-1 (summary)');
+await snap('audit');}finally{await browser.close();await server.close()}

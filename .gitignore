@@ -1,0 +1,12 @@
+node_modules/
+.next/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+.nirnay-data/
+recovery-*.zip
+*.tsbuildinfo
+forge-app/static/main/build/

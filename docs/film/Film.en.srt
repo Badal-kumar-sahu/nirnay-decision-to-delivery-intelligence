@@ -1,0 +1,280 @@
+1
+00:00:00,450 --> 00:00:04,964
+Every software team makes important
+decisions. Architecture choices,
+
+2
+00:00:04,964 --> 00:00:09,745
+security requirements, product
+commitments and engineering standards
+are
+
+3
+00:00:09,745 --> 00:00:14,658
+documented in Confluence. But as work
+moves into Jira, those decisions can
+
+4
+00:00:14,658 --> 00:00:19,306
+become disconnected from execution.
+Requirements drift, contradictions
+
+5
+00:00:19,306 --> 00:00:23,821
+appear, and teams may discover the
+problem only after costly rework.
+
+6
+00:00:25,450 --> 00:00:30,167
+Introducing NIRNAY, Decision-to-Delivery
+Intelligence. Built on Atlassian
+
+7
+00:00:30,167 --> 00:00:34,820
+Forge, NIRNAY connects approved
+decisions with engineering work, detects
+
+8
+00:00:34,820 --> 00:00:39,473
+inconsistencies, recommends evidence-
+backed corrections, and helps teams
+
+9
+00:00:39,473 --> 00:00:44,256
+verify that their work items remain
+aligned with organizational decisions.
+
+10
+00:00:45,450 --> 00:00:49,205
+NIRNAY transforms disconnected project
+information into a structured
+
+11
+00:00:49,205 --> 00:00:53,127
+decision-to-delivery workflow. It
+discovers decisions, connects related
+
+12
+00:00:53,127 --> 00:00:56,827
+work, detects execution gaps, explains
+the evidence, and recommends
+
+13
+00:00:56,827 --> 00:01:00,528
+corrective actions. Every supported
+change requires human approval,
+
+14
+00:01:00,528 --> 00:01:04,229
+followed by independent verification and
+persistent audit evidence.
+
+15
+00:01:05,450 --> 00:01:10,382
+Consider a real demonstration scenario.
+In Confluence, architecture
+
+16
+00:01:10,382 --> 00:01:15,094
+decision ADR-042 establishes PostgreSQL
+as the approved database
+
+17
+00:01:15,094 --> 00:01:19,658
+technology. The decision contains its
+rationale, ownership and
+
+18
+00:01:19,658 --> 00:01:24,885
+implementation requirements. It
+represents the documented architectural
+
+19
+00:01:24,885 --> 00:01:29,155
+agreement that the engineering team is
+expected to follow.
+
+20
+00:01:30,450 --> 00:01:34,768
+However, the linked Jira issue
+originally instructed engineers to
+
+21
+00:01:34,768 --> 00:01:39,484
+implement MongoDB. The work item
+contradicted the approved architecture
+
+22
+00:01:39,484 --> 00:01:44,401
+decision. Without a systematic
+connection between decisions and
+execution,
+
+23
+00:01:44,401 --> 00:01:49,250
+this inconsistency could remain
+unnoticed until implementation or
+review.
+
+24
+00:01:50,450 --> 00:01:55,474
+NIRNAY scans the selected workspace,
+retrieves the decision and its linked
+
+25
+00:01:55,474 --> 00:02:00,159
+Jira issue, and identifies the
+contradiction. Instead of producing an
+
+26
+00:02:00,159 --> 00:02:04,979
+unexplained alert, it presents evidence
+from both sources, connects the
+
+27
+00:02:04,979 --> 00:02:09,189
+finding to the original decision, and
+explains exactly why the
+
+28
+00:02:09,189 --> 00:02:12,109
+implementation requirement is
+inconsistent.
+
+29
+00:02:15,450 --> 00:02:20,248
+NIRNAY generates a precise correction
+proposal, replacing MongoDB with
+
+30
+00:02:20,248 --> 00:02:25,184
+PostgreSQL while preserving unrelated
+issue content. The system does not
+
+31
+00:02:25,184 --> 00:02:30,257
+silently modify engineering work. An
+authorized human reviews the evidence
+
+32
+00:02:30,257 --> 00:02:34,781
+and approves the proposed change. Only
+then can NIRNAY execute the
+
+33
+00:02:34,781 --> 00:02:39,442
+restricted Jira update, with
+authorization, freshness and duplicate-
+
+34
+00:02:39,442 --> 00:02:40,882
+execution safeguards.
+
+35
+00:02:45,450 --> 00:02:49,912
+After execution, NIRNAY independently
+retrieves the updated Jira issue and
+
+36
+00:02:49,912 --> 00:02:54,073
+verifies the resulting description. In
+the demonstrated workflow, the
+
+37
+00:02:54,073 --> 00:02:58,475
+expected and observed document hashes
+matched, the database contradiction
+
+38
+00:02:58,475 --> 00:03:02,937
+disappeared, and the audit history
+persisted after refresh and deployment.
+
+39
+00:03:02,937 --> 00:03:07,037
+This verifies requirement consistency,
+rather than claiming that the
+
+40
+00:03:07,037 --> 00:03:09,148
+underlying source code has changed.
+
+41
+00:03:10,450 --> 00:03:15,200
+NIRNAY also integrates with Atlassian
+Rovo. Its Decision Investigator
+
+42
+00:03:15,200 --> 00:03:19,950
+agent helps teams investigate decision
+gaps through natural language,
+
+43
+00:03:19,950 --> 00:03:24,768
+using connected evidence. In the live
+demonstration, Rovo examined the
+
+44
+00:03:24,768 --> 00:03:29,243
+decision and Jira issue and confirmed
+their PostgreSQL alignment.
+
+45
+00:03:30,450 --> 00:03:34,228
+NIRNAY combines Forge Custom UI,
+permission-aware Jira and Confluence
+
+46
+00:03:34,228 --> 00:03:38,225
+integrations, deterministic
+intelligence, persistent Forge storage,
+and a
+
+47
+00:03:38,225 --> 00:03:42,003
+Rovo agent. Its governance layer
+controls supported mutations through
+
+48
+00:03:42,003 --> 00:03:45,452
+authorization, human approval, freshness
+checks and independent
+
+49
+00:03:45,452 --> 00:03:49,230
+verification, while production
+installations begin in read-only mode.
+
+50
+00:03:50,450 --> 00:03:56,059
+For an engineering lead, the value is
+catching drift while a requirement
+
+51
+00:03:56,059 --> 00:04:01,824
+is still easy to change. An architect
+can trace the decision to a specific
+
+52
+00:04:01,824 --> 00:04:07,512
+task. A reviewer can show exactly what
+changed, and why. And the team can
+
+53
+00:04:07,512 --> 00:04:12,888
+see what still needs attention. Here,
+the issue still needs an owner.
+
+54
+00:04:15,450 --> 00:04:20,773
+One decision. One carefully reviewed
+change. A record that survives the
+
+55
+00:04:20,773 --> 00:04:26,096
+next deployment. NIRNAY. From decision
+to outcome. Built by Badal Kumar
+
+56
+00:04:26,096 --> 00:04:28,270
+Sahu for Atlassian Codegeist.

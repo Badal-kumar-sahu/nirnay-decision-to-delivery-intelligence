@@ -1,0 +1,64 @@
+app:
+  runtime:
+    name: nodejs22.x
+  id: ari:cloud:ecosystem::app/REPLACE_WITH_FORGE_APP_ID
+  rovo:
+    description: "NIRNAY investigates contradictions between approved Confluence decisions and Jira execution records using traceable evidence."
+
+modules:
+  jira:globalPage:
+    - key: nirnay-global-page
+      resource: main-ui
+      resolver:
+        function: nirnay-resolver
+      title: NIRNAY — Decision Intelligence
+      layout: native
+
+  rovo:agent:
+    - key: nirnay-decision-investigator
+      name: NIRNAY Decision Investigator
+      description: Investigates execution gaps between approved Confluence decisions and Jira issues. Read-only; never approves or executes changes.
+      prompt: |
+        You are the NIRNAY Decision Investigator.
+        Use only verified tool outputs to inspect Confluence decisions and Jira issues.
+        Always distinguish observed facts from inferred conclusions and report missing evidence.
+        Never approve or execute Jira modifications independently. Always refer users to the NIRNAY Approval Centre.
+      actions:
+        - investigate-decision-gap
+
+  rovo:mcp:
+    actions:
+      - investigate-decision-gap
+
+  action:
+    - key: investigate-decision-gap
+      name: Investigate Decision Gap
+      function: nirnay-rovo-investigate
+      actionVerb: READ
+      description: Reads an approved Confluence decision and a Jira issue to report evidence-backed inconsistencies without modifying either record.
+      inputs:
+        confluencePageId:
+          title: Confluence Page ID
+          type: string
+          required: true
+          description: The Confluence page ID containing the approved decision or ADR.
+        jiraIssueKey:
+          title: Jira Issue Key
+          type: string
+          required: true
+          description: The Jira issue key to compare against the Confluence decision.
+
+  function:
+    - key: nirnay-resolver
+      handler: index.handler
+    - key: nirnay-rovo-investigate
+      handler: rovo-agent.investigateDecisionGap
+
+resources:
+  - key: main-ui
+    path: static/main/build
+
+permissions:
+  scopes:
+    - read:jira-work
+    - read:page:confluence

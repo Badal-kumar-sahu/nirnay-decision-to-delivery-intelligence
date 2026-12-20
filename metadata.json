@@ -1,0 +1,6 @@
+{
+  "name": "NIRNAY — Decision-to-Delivery Intelligence",
+  "description": "Evidence-first decision-to-delivery intelligence platform for Atlassian Codegeist 2026 connecting Confluence decisions with Jira execution, human approvals, and verified outcomes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

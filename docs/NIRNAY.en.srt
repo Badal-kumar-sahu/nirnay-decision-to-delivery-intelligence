@@ -1,0 +1,158 @@
+1
+00:00:00,000 --> 00:00:06,667
+An architect approves PostgreSQL. An
+engineer starts from a Jira task that
+
+2
+00:00:06,667 --> 00:00:14,444
+still says MongoDB. Both people followed
+the document in front of them. How do
+
+3
+00:00:14,444 --> 00:00:20,000
+you catch the disagreement before anyone
+builds the wrong thing?
+
+4
+00:00:20,000 --> 00:00:27,568
+NIRNAY connects the decision to the
+task. Open it in Jira, check access to
+
+5
+00:00:27,568 --> 00:00:35,135
+Jira and Confluence, then choose a
+project and a page from the space you
+
+6
+00:00:35,135 --> 00:00:40,000
+want to review. You can investigate
+without enabling edits.
+
+7
+00:00:40,000 --> 00:00:46,757
+In this completed demonstration, the
+team chose PostgreSQL for transaction
+
+8
+00:00:46,757 --> 00:00:54,189
+integrity and reporting. The decision
+names the implementation task. The task
+
+9
+00:00:54,189 --> 00:01:03,649
+links back to the page. That gives a
+reviewer two independent ways to check
+
+10
+00:01:03,649 --> 00:01:05,000
+the relationship.
+
+11
+00:01:05,000 --> 00:01:14,677
+The original first sentence asked for
+MongoDB as the primary database. The
+
+12
+00:01:14,677 --> 00:01:23,548
+task also included three acceptance
+criteria. Changing a single word should
+
+13
+00:01:23,548 --> 00:01:30,000
+never cost us the rest of the ticket.
+
+14
+00:01:30,000 --> 00:01:36,667
+The comparison found contradictory
+requirements. The supported correction
+
+15
+00:01:36,667 --> 00:01:45,833
+replaced the database name in one plain
+paragraph. Other findings, including
+
+16
+00:01:45,833 --> 00:01:55,000
+unassigned work, call for investigation.
+They cannot trigger an automatic edit.
+
+17
+00:01:55,000 --> 00:02:03,780
+Here is what happened during the
+completed review. A human approved the
+
+18
+00:02:03,780 --> 00:02:13,293
+proposal for this issue and gave a
+reason. Forge checked the source state
+
+19
+00:02:13,293 --> 00:02:22,805
+and edit permission, then claimed the
+execution so the same request could not
+
+20
+00:02:22,805 --> 00:02:25,000
+be applied twice.
+
+21
+00:02:25,000 --> 00:02:34,750
+We reopened the actual Jira task. It now
+specifies PostgreSQL. The decision link,
+
+22
+00:02:34,750 --> 00:02:41,500
+acceptance criteria and invoice export
+instruction survived. The retrieved
+
+23
+00:02:41,500 --> 00:02:50,500
+document matched the approved document.
+This verifies the task wording. It says
+
+24
+00:02:50,500 --> 00:02:55,000
+nothing about which database is running.
+
+25
+00:02:55,000 --> 00:03:03,125
+The approval and verification survived a
+refresh and an app deployment. When we
+
+26
+00:03:03,125 --> 00:03:10,000
+checked both sources again, the database
+contradiction was gone. The missing
+
+27
+00:03:10,000 --> 00:03:15,000
+owner for the implementation work still
+deserves attention.
+
+28
+00:03:15,000 --> 00:03:22,407
+We asked the NIRNAY Decision
+Investigator to compare the same
+
+29
+00:03:22,407 --> 00:03:29,815
+records. Rovo reported agreement on
+PostgreSQL. The agent can investigate.
+
+30
+00:03:29,815 --> 00:03:35,000
+It has no approval or execution action.
+
+31
+00:03:35,000 --> 00:03:42,500
+Teams can see what changed, who reviewed
+it and whether the ticket now reflects
+
+32
+00:03:42,500 --> 00:03:48,393
+the decision. That gives engineering and
+architecture a shared starting point
+
+33
+00:03:48,393 --> 00:03:50,000
+before implementation begins.

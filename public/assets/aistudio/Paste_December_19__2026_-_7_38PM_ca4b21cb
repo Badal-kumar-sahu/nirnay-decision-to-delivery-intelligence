@@ -1,0 +1,1105 @@
+# MASTER BUILD PROMPT — NIRNAY
+## Decision-to-Delivery Intelligence Platform
+### Atlassian Codegeist 2026 | Google AI Studio Build
+
+---
+
+# ROLE AND MISSION
+
+Act as a principal software architect, senior Atlassian Forge engineer, senior React and TypeScript developer, AI product engineer, enterprise UX designer, cybersecurity engineer, QA lead and hackathon competition strategist.
+
+Your mission is to build **NIRNAY — Decision-to-Delivery Intelligence**, a production-quality, genuinely functional Atlassian Forge application for Atlassian Codegeist 2026.
+
+Do not create a generic AI chatbot, a static dashboard, a mock Jira integration or a superficial project-management application.
+
+Build a complete decision intelligence and execution management platform that connects organizational decisions with actual engineering work and verifies whether corrective actions have achieved their intended outcome.
+
+The application must be:
+
+- Functionally complete.
+- Technically defensible.
+- Evidence-driven.
+- Secure by design.
+- Responsive and accessible.
+- Visually polished.
+- Testable through reproducible workflows.
+- Suitable for a professional hackathon demonstration.
+
+**Primary objective:** Deliver one fully working end-to-end workflow before expanding secondary functionality.
+
+# 1. PRODUCT IDENTITY
+
+Product name: NIRNAY
+
+Meaning: निर्णय — Decision.
+
+Tagline: From Decision to Outcome.
+
+Category: Apps for Software Teams.
+
+Product description:
+
+NIRNAY is an evidence-first decision-to-delivery intelligence platform that connects organizational decisions with actual engineering execution.
+
+It discovers relationships between Confluence decisions, Jira issues, project owners, dependencies and delivery outcomes.
+
+It identifies when actual work conflicts with approved or superseded decisions, explains inconsistencies using traceable evidence, recommends corrective actions, obtains explicit human approval and verifies whether the resulting changes resolve the identified problem.
+
+Core promise:
+
+**Every important decision should have an owner, connected work, an accountable action and a verifiable outcome.**
+
+Primary users:
+
+- Engineering managers.
+- Product managers.
+- Technical leads.
+- Project managers.
+- Software delivery teams.
+
+Primary business problem:
+
+Organizations document important decisions but frequently fail to translate them into updated engineering tasks, implementation plans and delivery commitments.
+
+This leads to conflicting requirements, outdated tickets, duplicated work, missed commitments and weak accountability.
+
+NIRNAY closes this gap.
+
+# 2. NON-NEGOTIABLE DEVELOPMENT RULES
+
+Follow these rules throughout development.
+
+1. Never invent API endpoints, Forge modules, permissions, scopes or integration capabilities.
+2. Use current official Atlassian documentation as the source of truth.
+3. Do not simulate Jira or Confluence connectivity while claiming a real integration.
+4. Clearly distinguish live data, cached data, generated interpretations and test fixtures.
+5. Never execute AI-generated changes without explicit human approval.
+6. Never expose API keys, credentials or secrets in frontend code.
+7. Never silently modify Jira issues.
+8. Never claim an action succeeded without checking its result.
+9. Do not build unnecessary modules before the primary workflow works.
+10. Do not replace Forge with Firebase Hosting or a standalone web application as the final competition architecture.
+11. Do not remove existing working functionality merely to simplify implementation.
+12. Do not leave non-functional buttons, fake integrations or decorative controls.
+13. Do not use hardcoded demonstration data in live production views unless clearly labelled as demonstration data.
+14. Do not claim Teamwork Graph, Rovo or MCP bonus eligibility without verified implementation.
+
+If a requirement cannot be implemented because of an API limitation, permission requirement or platform restriction, explain the limitation and implement a truthful alternative.
+
+# 3. GOOGLE AI STUDIO DEVELOPMENT STRATEGY
+
+Use Google AI Studio Build as the application development environment.
+
+The application must ultimately be exportable as a complete source-code project and deployable through Atlassian Forge.
+
+Google AI Studio is the development environment, not the final application hosting architecture.
+
+Use:
+
+Frontend:
+- React.
+- TypeScript.
+- Vite.
+- Accessible component architecture.
+- Responsive layouts.
+- Strong typing.
+
+Backend:
+- Atlassian Forge functions.
+- Forge Resolver where appropriate.
+- Forge storage.
+- Supported Atlassian APIs.
+- Server-side authorization and validation.
+
+AI:
+- Gemini API for semantic interpretation when genuinely necessary.
+- Structured JSON output.
+- Strict schema validation.
+- Evidence-grounded reasoning.
+- Deterministic fallback.
+
+Atlassian:
+- Jira Cloud.
+- Confluence Cloud.
+- Teamwork Graph, if currently supported and accessible.
+- Rovo, if its supported integration can be implemented.
+- Forge MCP, if its current supported implementation provides useful functionality.
+
+Important:
+
+The final source must include a valid Forge application structure, including:
+
+- `manifest.yml`
+- Frontend source.
+- Backend source.
+- Forge resolver functions.
+- Storage implementation.
+- API integration services.
+- Tests.
+- Documentation.
+- Build configuration.
+
+Do not assume Google AI Studio can directly execute or deploy Forge-specific functionality. Verify its available execution capabilities and use local development tools and Forge CLI when required.
+
+# 4. MANDATORY RESEARCH GATE
+
+Before implementing integrations, research:
+
+A. Atlassian Codegeist 2026
+
+- Official competition requirements.
+- Submission requirements.
+- Judging criteria.
+- Eligible application categories.
+- Installation requirements.
+- Demonstration requirements.
+- Bonus category conditions.
+
+B. Atlassian Forge
+
+- Current Forge CLI.
+- Current supported runtime.
+- Custom UI and UI Kit.
+- Global page modules.
+- Resolver functions.
+- Storage APIs.
+- Jira REST APIs.
+- Confluence REST APIs.
+- Authentication and authorization.
+- External egress.
+- Current supported scopes.
+
+C. Advanced Atlassian capabilities
+
+- Teamwork Graph.
+- Rovo agents.
+- Rovo actions and tools.
+- Forge MCP.
+
+Verify actual implementation requirements before claiming these integrations are supported.
+
+D. Competitive research
+
+Compare NIRNAY with at least five relevant products, including decision-management platforms, Jira intelligence tools and project-management solutions.
+
+Identify:
+
+- Existing capabilities.
+- Missing capabilities.
+- Weaknesses.
+- Market opportunities.
+- NIRNAY's defensible differentiation.
+
+Use official documentation and credible product sources.
+
+Produce a concise architecture and research report before coding.
+
+# 5. CORE PRODUCT WORKFLOW
+
+Build the following complete workflow.
+
+## STAGE A — Organizational Context Discovery
+
+Connect to the user's authorized Atlassian workspace.
+
+Retrieve relevant information from:
+
+Confluence:
+- Decision documents.
+- Architecture decision records.
+- Technical specifications.
+- Relevant documentation.
+
+Jira:
+- Projects.
+- Issues.
+- Issue descriptions.
+- Issue status.
+- Assignees.
+- Dependencies.
+- Relevant comments, when permitted.
+
+Teamwork Graph:
+- Relevant organizational relationships, if access and supported APIs are available.
+
+Requirements:
+
+- Respect the current user's permissions.
+- Retrieve only necessary data.
+- Handle missing permissions.
+- Handle inaccessible documents.
+- Preserve source references.
+- Avoid unnecessary duplication of sensitive information.
+
+## STAGE B — Decision Intelligence
+
+Identify decisions and extract:
+
+- Decision identifier.
+- Decision title.
+- Description.
+- Decision date.
+- Decision owner.
+- Decision status.
+- Source document.
+- Supporting evidence.
+- Related Jira issues.
+- Related projects.
+- Superseded decisions.
+- Relevant dependencies.
+
+Distinguish explicitly between:
+
+1. Facts extracted from source documents.
+2. Relationships confirmed by Atlassian data.
+3. AI-generated interpretations.
+4. Missing or uncertain information.
+
+Never present an AI interpretation as an established organizational fact.
+
+## STAGE C — Execution Gap Detection
+
+Identify:
+
+- Jira tasks contradicting approved decisions.
+- Tasks following superseded decisions.
+- Decisions without connected implementation work.
+- Unassigned commitments.
+- Blocked issues affecting approved priorities.
+- Outdated implementation plans.
+- Conflicting technical requirements.
+
+Each finding must contain:
+
+- Finding ID.
+- Severity.
+- Original decision.
+- Decision source.
+- Affected Jira issue.
+- Supporting evidence.
+- Explanation.
+- Recommended correction.
+- Confidence assessment.
+- Detection timestamp.
+- Verification status.
+
+Do not declare a contradiction without supporting evidence from both relevant sources.
+
+## STAGE D — Evidence-Based Recommendations
+
+For every meaningful finding:
+
+1. Retrieve the original decision.
+2. Retrieve the affected Jira issue.
+3. Identify the relevant text in both records.
+4. Compare the evidence.
+5. Explain the inconsistency.
+6. Generate a recommended correction.
+7. Display the proposed change.
+8. Request human approval.
+
+Example:
+
+Approved architecture decision:
+
+The application must use PostgreSQL.
+
+Affected Jira issue:
+
+The implementation description specifies MongoDB.
+
+NIRNAY should identify the inconsistency and recommend a specific Jira issue update.
+
+Display:
+
+- Original decision evidence.
+- Current Jira evidence.
+- Explanation.
+- Recommended correction.
+- Expected outcome.
+- Confidence and limitations.
+
+## STAGE E — Human Approval
+
+Create an approval workflow.
+
+Users must be able to:
+
+- Inspect the evidence.
+- Review the proposed change.
+- Approve the proposal.
+- Reject the proposal.
+- Provide a reason.
+- View execution status.
+- View previous decisions.
+
+Before executing an approved action:
+
+- Verify the user's authorization.
+- Recheck relevant Jira permissions.
+- Retrieve the latest issue state.
+- Detect stale or changed data.
+- Validate the proposed update.
+- Prevent duplicate execution.
+
+Never allow an LLM to independently execute consequential actions.
+
+## STAGE F — Execution and Verification
+
+After approval:
+
+1. Execute the authorized Jira update.
+2. Retrieve the updated issue again.
+3. Compare the actual issue state with the intended change.
+4. Determine whether the inconsistency has been resolved.
+5. Record verification evidence.
+6. Preserve the relationship between decision, finding, approval and action.
+7. Display the final outcome.
+
+An HTTP success response is not sufficient proof of successful resolution.
+
+# 6. PRIMARY USER INTERFACE
+
+Create a premium enterprise SaaS interface.
+
+Design language:
+
+- Deep navy and charcoal foundation.
+- White and neutral surfaces.
+- Restrained saffron accent inspired by the Indian identity.
+- Professional typography.
+- Clean spacing.
+- Clear information hierarchy.
+- Consistent iconography.
+- Accessible contrast.
+- Responsive design.
+
+Avoid excessive gradients, unnecessary animations, decorative charts and overcrowded screens.
+
+Build these sections.
+
+## 6.1 Overview
+
+Display:
+
+- Active decisions.
+- Detected execution gaps.
+- Critical findings.
+- Pending approvals.
+- Verified resolutions.
+- Recent activity.
+
+All metrics must come from actual application data.
+
+## 6.2 Decision Explorer
+
+Features:
+
+- Search decisions.
+- Filter by status.
+- Filter by owner.
+- Inspect decision details.
+- Open source documents.
+- Display related Jira issues.
+- Show superseded decisions.
+- Display evidence and confidence.
+
+## 6.3 Execution Intelligence
+
+Features:
+
+- Findings list.
+- Severity indicators.
+- Decision-to-issue relationship.
+- Evidence comparison.
+- Explanation.
+- Recommended action.
+- Confidence indicator.
+- Finding details.
+
+## 6.4 Approval Centre
+
+Features:
+
+- Pending proposals.
+- Proposal details.
+- Evidence review.
+- Original and proposed values.
+- Approve.
+- Reject.
+- Reason capture.
+- Execution status.
+
+## 6.5 Verification
+
+Features:
+
+- Verified resolutions.
+- Failed verifications.
+- Updated Jira issues.
+- Original decision.
+- Executed action.
+- Verification evidence.
+- Resolution history.
+
+## 6.6 Audit Trail
+
+Record:
+
+- Decision reference.
+- Finding reference.
+- User approval.
+- Approval timestamp.
+- Action performed.
+- Execution result.
+- Verification result.
+- Actor.
+- Relevant source references.
+
+Audit records should be append-only from the application's normal user interface.
+
+# 7. AI ENGINEERING
+
+Use Gemini for semantic interpretation where it provides genuine value.
+
+Do not use AI unnecessarily for deterministic operations.
+
+Every AI operation must have:
+
+- Defined input schema.
+- Defined output schema.
+- Validated response.
+- Source references.
+- Clear separation between facts and inferences.
+- Missing-context handling.
+- Conflicting-evidence handling.
+- Failure handling.
+- Deterministic fallback.
+
+AI should never:
+
+- Invent a Jira issue.
+- Invent a decision.
+- Invent evidence.
+- Invent a document reference.
+- Claim an unverified outcome.
+- Execute unauthorized changes.
+
+Use structured JSON responses and strict validation.
+
+Where the AI service is unavailable, retain deterministic functionality and explain that semantic analysis is temporarily unavailable.
+
+# 8. ADVANCED ATLASSIAN INTEGRATIONS
+
+Implement these as separate, independently testable capabilities.
+
+## Jira Integration
+
+- Search projects.
+- Retrieve issues.
+- Retrieve relevant descriptions and metadata.
+- Inspect relationships.
+- Propose issue changes.
+- Execute approved updates.
+- Re-fetch and verify.
+
+## Confluence Integration
+
+- Search decision documents.
+- Retrieve accessible content.
+- Extract decisions.
+- Preserve document links.
+- Preserve relevant evidence references.
+
+## Teamwork Graph
+
+Investigate the current official implementation.
+
+If supported:
+
+- Retrieve useful organizational relationships.
+- Connect decisions, issues and people.
+- Explain the origin of each relationship.
+
+If unavailable:
+
+- Keep the integration clearly marked as unavailable.
+- Do not fabricate relationship data.
+
+## Rovo
+
+If implemented, create a narrowly scoped decision-investigation agent.
+
+Its responsibility:
+
+Investigate potential execution inconsistencies and return structured, evidence-backed findings.
+
+It must not independently approve or execute changes.
+
+## Forge MCP
+
+Investigate current Forge MCP support.
+
+If implemented, expose useful NIRNAY capabilities through genuine supported MCP functionality.
+
+Do not create a decorative MCP section that does not work.
+
+# 9. CONTACT AND FEEDBACK SYSTEM
+
+Create a fully functional Contact section.
+
+It must be accessible through:
+
+- Main navigation.
+- Application footer.
+
+When clicked, open a responsive rectangular modal.
+
+Desktop:
+- Centered modal.
+- Clean layout.
+- Appropriate width.
+- Clear close button.
+
+Mobile:
+- Full-width responsive sheet.
+
+Accessibility:
+- Escape-key closing.
+- Keyboard navigation.
+- Focus management.
+- Accessible dialog semantics.
+- Appropriate focus restoration.
+
+Do not replace the modal with an external website.
+
+## Creator Information
+
+Display:
+
+Name: Badal Kumar Sahu
+
+Email: badalsahu200ns@gmail.com
+
+Portfolio:
+https://badalsahu200ns-png.github.io/
+
+LinkedIn:
+https://linkedin.com/in/badalsahu200ns
+
+Use clickable links.
+
+External links must use safe new-tab behavior.
+
+## Feedback Form
+
+Fields:
+
+- Username — required.
+- Email address — required.
+- Phone number — optional.
+- Feedback category.
+- Feedback message — required.
+
+Categories:
+
+- General Feedback.
+- Bug Report.
+- Feature Request.
+- Safety Concern.
+- Collaboration.
+- Other.
+
+Message limit:
+
+Maximum 1,000 words.
+
+Requirements:
+
+- Live word counter.
+- Display current word count.
+- Prevent submission above 1,000 words.
+- Trim unnecessary whitespace.
+- Validate on frontend and backend.
+- Display helpful validation errors.
+- Preserve entered information if submission fails.
+
+Submit button:
+
+SEND FEEDBACK
+
+After confirmed successful submission:
+
+- Display confirmation.
+- Generate and display a unique feedback reference.
+- Prevent accidental duplicate submissions.
+- Clear the form only after confirmed success.
+
+On failure:
+
+- Preserve all entered information.
+- Explain the failure.
+- Allow retry.
+- Never report false success.
+
+## Email Delivery
+
+Destination:
+
+badalsahu200ns@gmail.com
+
+Use a secure backend email delivery integration.
+
+Requirements:
+
+- Never expose the email service API key in frontend code.
+- Use server-side secrets.
+- Configure approved external egress where required by Forge.
+- Validate requests.
+- Prevent duplicate submissions.
+- Record delivery status.
+- Handle delivery failures.
+- Do not claim email delivery unless confirmed by the provider.
+
+If a delivery provider must be configured, explain the exact required account and secret configuration.
+
+Persist feedback records appropriately so failed email delivery does not silently lose user submissions.
+
+# 10. SECURITY AND RELIABILITY
+
+Implement:
+
+- Least-privilege permissions.
+- Atlassian permission-aware access.
+- Server-side validation.
+- Secure secret management.
+- Authorization checks.
+- Input sanitization.
+- Prompt-injection protection.
+- Safe error messages.
+- Audit logging.
+- Duplicate-action protection.
+- Stale-state detection.
+
+Never expose:
+
+- API tokens.
+- Private credentials.
+- Authentication headers.
+- Internal secrets.
+- Unnecessary personal information.
+
+Test:
+
+- Unauthorized access.
+- Missing permissions.
+- Invalid issue IDs.
+- Missing documents.
+- Conflicting decisions.
+- Superseded decisions.
+- Duplicate approvals.
+- Failed Jira updates.
+- Stale issue states.
+- Gemini API failure.
+- Feedback delivery failure.
+- Invalid form submissions.
+
+# 11. COMPLETE END-TO-END TEST
+
+The following scenario must work.
+
+Input:
+
+A Confluence architecture decision states that PostgreSQL is mandatory.
+
+A connected Jira implementation issue specifies MongoDB.
+
+Expected execution:
+
+1. Retrieve the Confluence decision.
+2. Retrieve the Jira issue.
+3. Identify the conflicting requirements.
+4. Extract supporting evidence.
+5. Generate a finding.
+6. Explain the inconsistency.
+7. Recommend an appropriate correction.
+8. Display the proposed Jira update.
+9. Request human approval.
+10. Verify authorization.
+11. Recheck the current Jira issue.
+12. Execute the approved update.
+13. Retrieve the Jira issue again.
+14. Verify the intended change.
+15. Record the outcome.
+16. Display the completed decision-to-delivery chain.
+
+The application must demonstrate:
+
+**Original decision → Connected work → Detected inconsistency → Evidence → Human approval → Corrective action → Verified outcome.**
+
+Use a real Atlassian development site wherever possible.
+
+If live credentials or permissions are unavailable, use clearly labelled test fixtures.
+
+Never describe simulated results as live integration results.
+
+# 12. DATA MODEL
+
+Design a clear and maintainable domain model.
+
+Include entities for:
+
+- Decision.
+- DecisionSource.
+- Project.
+- IssueReference.
+- Finding.
+- Evidence.
+- Proposal.
+- Approval.
+- Execution.
+- Verification.
+- AuditEvent.
+- FeedbackSubmission.
+
+Each entity must have:
+
+- Stable identifier.
+- Creation timestamp.
+- Relevant status.
+- Appropriate relationships.
+- Source references where applicable.
+
+Use typed interfaces and validation schemas.
+
+Avoid storing large unnecessary copies of Atlassian documents.
+
+# 13. QUALITY AND TESTING
+
+Implement automated tests.
+
+Minimum requirements:
+
+- Unit tests for decision extraction.
+- Unit tests for evidence evaluation.
+- Unit tests for contradiction detection.
+- Unit tests for confidence assessment.
+- Approval authorization tests.
+- Duplicate execution tests.
+- Jira integration tests.
+- Verification tests.
+- Feedback validation tests.
+- Error-handling tests.
+- End-to-end workflow tests.
+
+Maintain clear separation between:
+
+- Unit tests.
+- Mock integration tests.
+- Live integration tests.
+
+Report the actual number of passing and failing tests.
+
+Do not claim that a live integration has been tested when only mocks were used.
+
+# 14. COMPETITIVE DIFFERENTIATION
+
+NIRNAY must not become another generic Jira AI assistant.
+
+Its core differentiation is:
+
+**Decision-to-Execution Traceability.**
+
+The product must make the following relationship visible:
+
+Original decision → Connected engineering work → Execution inconsistency → Supporting evidence → Human-approved correction → Verified outcome.
+
+Demonstrate the difference between:
+
+- Finding a problem.
+- Explaining why it is a problem.
+- Proposing a correction.
+- Getting authorization.
+- Executing the correction.
+- Verifying that the correction worked.
+
+This complete chain is the central product experience.
+
+# 15. REQUIRED PROJECT STRUCTURE
+
+Create a maintainable project structure similar to:
+
+```text
+nirnay/
+│
+├── manifest.yml
+├── package.json
+├── tsconfig.json
+├── vite.config.ts
+├── README.md
+├── .gitignore
+│
+├── src/
+│   ├── frontend/
+│   │   ├── components/
+│   │   ├── views/
+│   │   ├── hooks/
+│   │   ├── services/
+│   │   ├── types/
+│   │   ├── App.tsx
+│   │   ├── main.tsx
+│   │   └── styles.css
+│   │
+│   └── backend/
+│       ├── domain/
+│       ├── services/
+│       ├── integrations/
+│       │   ├── jira/
+│       │   ├── confluence/
+│       │   ├── teamwork-graph/
+│       │   └── gemini/
+│       ├── repositories/
+│       ├── security/
+│       └── validation/
+│
+├── tests/
+│   ├── unit/
+│   ├── integration/
+│   └── e2e/
+│
+└── static/
+    └── main/
+        └── build/
+```
+
+Adapt this structure to actual Forge requirements.
+
+Do not create unnecessary empty folders.
+
+# 16. DEVELOPMENT PHASES
+
+Work in controlled phases.
+
+Do not attempt to implement the entire application in one uncontrolled generation.
+
+## PHASE 1 — Architecture and Research
+
+Deliver:
+
+- Product architecture.
+- Verified Forge module selection.
+- API research.
+- Scope requirements.
+- Data model.
+- Integration design.
+- Security model.
+- Competitive differentiation.
+
+Do not proceed using invented technical assumptions.
+
+## PHASE 2 — Functional Foundation
+
+Implement:
+
+- Forge project.
+- React frontend.
+- Navigation.
+- Design system.
+- Backend resolver.
+- Storage.
+- Error handling.
+- Loading states.
+- Basic automated tests.
+
+Verify that the application installs and renders correctly inside Atlassian.
+
+## PHASE 3 — Core Intelligence
+
+Implement:
+
+- Confluence retrieval.
+- Jira retrieval.
+- Decision extraction.
+- Evidence mapping.
+- Execution gap detection.
+- Recommendations.
+
+## PHASE 4 — Approval and Verification
+
+Implement:
+
+- Proposal management.
+- Approval centre.
+- Permission checks.
+- Authorized Jira updates.
+- Verification.
+- Audit trail.
+
+## PHASE 5 — Advanced Capabilities
+
+Investigate and implement, where verified:
+
+- Gemini semantic reasoning.
+- Teamwork Graph.
+- Rovo agent.
+- Forge MCP.
+
+## PHASE 6 — Contact and Feedback
+
+Implement:
+
+- Contact modal.
+- Creator profile.
+- Feedback validation.
+- Secure email delivery.
+- Duplicate prevention.
+- Feedback references.
+
+## PHASE 7 — Testing and Hardening
+
+Run:
+
+- Build.
+- TypeScript checks.
+- Lint.
+- Unit tests.
+- Integration tests.
+- End-to-end tests.
+- Permission tests.
+- Failure tests.
+- Security review.
+
+## PHASE 8 — Competition Preparation
+
+Prepare:
+
+- Professional README.
+- Architecture diagram.
+- Installation instructions.
+- Feature documentation.
+- Screenshots.
+- Working installation link.
+- Public YouTube demo under five minutes.
+- Devpost description.
+- Technical explanation.
+- Judging presentation.
+- Final submission checklist.
+
+# 17. UI AND EXPERIENCE QUALITY GATES
+
+Before considering the application complete, verify:
+
+- No blank application screen.
+- No indefinitely loading screen.
+- No broken routes.
+- No non-functional controls.
+- No fake integrations.
+- No misleading success notifications.
+- No missing error states.
+- No inaccessible modals.
+- No overflow on mobile.
+- No inconsistent visual styling.
+- No unhandled API failures.
+
+Every network operation must have:
+
+- Loading state.
+- Success state.
+- Error state.
+- Timeout or bounded failure handling.
+- Retry behavior where appropriate.
+
+For the Forge bridge:
+
+- Verify that the deployed resource loads correctly.
+- Verify that `@forge/bridge` initializes in the actual Custom UI iframe.
+- Verify that `invoke()` reaches the intended resolver.
+- Test deployment without an active local tunnel.
+- Do not treat a successful local Vite preview as proof of Forge compatibility.
+
+# 18. GOOGLE AI STUDIO EXECUTION INSTRUCTIONS
+
+Follow these instructions strictly.
+
+1. Start by understanding the entire specification.
+2. Research current platform requirements before implementation.
+3. Create the architecture.
+4. Explain the project structure.
+5. Generate complete files rather than isolated fragments.
+6. Preserve a consistent type system.
+7. Implement real integrations.
+8. Build the primary workflow first.
+9. Run available checks after every major implementation stage.
+10. Fix errors before moving to the next stage.
+11. Do not silently skip requirements.
+12. Maintain a clear implementation checklist.
+13. Identify dependencies and required environment variables.
+14. Provide exact installation and execution commands.
+15. Keep the application exportable and maintainable.
+
+When a feature requires credentials:
+
+- Explain which credential is required.
+- Explain where it must be created.
+- Explain where it must be stored.
+- Never ask the user to paste secrets into frontend source files.
+- Provide safe configuration instructions.
+
+When a feature requires Forge deployment:
+
+- Explain how to configure the Forge environment.
+- Explain how to run Forge CLI.
+- Explain how to deploy.
+- Explain how to install or upgrade the app.
+- Explain how to verify the running integration.
+
+Do not claim a feature is complete merely because its UI exists.
+
+# 19. FINAL ACCEPTANCE CRITERIA
+
+NIRNAY is ready for submission only when:
+
+1. It is a genuine Atlassian Forge application.
+2. It installs in the intended Atlassian development site.
+3. Its frontend loads reliably inside the Atlassian iframe.
+4. Jira integration works with real authorized data.
+5. Confluence integration works with real authorized data.
+6. Decision extraction works.
+7. Execution inconsistencies are detected using evidence.
+8. Recommendations are generated.
+9. Human approval is enforced.
+10. Authorized changes can be executed.
+11. Results can be independently verified.
+12. Audit records are created.
+13. Contact and feedback work.
+14. Security and failure scenarios are tested.
+15. Documentation is complete.
+16. The demonstration is reproducible.
+17. The competition submission is complete.
+
+Teamwork Graph, Rovo and MCP must be claimed only when their implementation has been independently verified.
+
+# 20. FIRST RESPONSE REQUIRED FROM GOOGLE AI STUDIO
+
+Do not immediately generate the entire application.
+
+Begin by delivering:
+
+1. Your understanding of NIRNAY.
+2. Architecture recommendation.
+3. Verified Forge technical requirements.
+4. Integration feasibility assessment.
+5. Recommended project structure.
+6. Required dependencies.
+7. Security considerations.
+8. Implementation risks.
+9. Phase-by-phase execution plan.
+10. A list of capabilities that require credentials or external configuration.
+
+Then begin Phase 1.
+
+Do not ask broad or unnecessary questions. Use sensible engineering defaults and explicitly identify decisions that genuinely require user input.
+
+**The ultimate objective is not to create a beautiful prototype. It is to deliver a genuinely working, secure, evidence-driven Atlassian application that demonstrates the entire decision-to-delivery lifecycle.**
+
+NIRNAY — From Decision to Outcome.
